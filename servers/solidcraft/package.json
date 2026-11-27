@@ -1,0 +1,33 @@
+{
+  "name": "@artcraft-mcp/solidcraft",
+  "version": "1.0.0",
+  "mcpName": "io.github.artcraft-mcp/artcraft-solidcraft",
+  "description": "SolidCraft as MCP tools: 3D solids. Requires the SolidCraft app and its CLI.",
+  "bin": {
+    "artcraft-solidcraft": "bin/artcraft-solidcraft.js"
+  },
+  "files": [
+    "bin/",
+    "README.md"
+  ],
+  "os": [
+    "darwin"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "modelcontextprotocol",
+    "artcraft",
+    "solidcraft",
+    "craft"
+  ],
+  "homepage": "https://craft.wiki/apps/solidcraft/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/artcraft-mcp/artcraft-mcp.git",
+    "directory": "servers/solidcraft"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,33 @@
+{
+  "name": "@artcraft-mcp/designcraft",
+  "version": "1.0.0",
+  "mcpName": "io.github.artcraft-mcp/artcraft-designcraft",
+  "description": "DesignCraft as MCP tools: layout and design. Requires the DesignCraft app and its CLI.",
+  "bin": {
+    "artcraft-designcraft": "bin/artcraft-designcraft.js"
+  },
+  "files": [
+    "bin/",
+    "README.md"
+  ],
+  "os": [
+    "darwin"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "modelcontextprotocol",
+    "artcraft",
+    "designcraft",
+    "craft"
+  ],
+  "homepage": "https://craft.wiki/apps/designcraft/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/artcraft-mcp/artcraft-mcp.git",
+    "directory": "servers/designcraft"
+  },
+  "license": "MIT"
+}

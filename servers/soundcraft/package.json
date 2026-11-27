@@ -1,0 +1,33 @@
+{
+  "name": "@artcraft-mcp/soundcraft",
+  "version": "1.0.0",
+  "mcpName": "io.github.artcraft-mcp/artcraft-soundcraft",
+  "description": "SoundCraft as MCP tools: audio. Requires the SoundCraft app and its CLI.",
+  "bin": {
+    "artcraft-soundcraft": "bin/artcraft-soundcraft.js"
+  },
+  "files": [
+    "bin/",
+    "README.md"
+  ],
+  "os": [
+    "darwin"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "modelcontextprotocol",
+    "artcraft",
+    "soundcraft",
+    "craft"
+  ],
+  "homepage": "https://craft.wiki/apps/soundcraft/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/artcraft-mcp/artcraft-mcp.git",
+    "directory": "servers/soundcraft"
+  },
+  "license": "MIT"
+}

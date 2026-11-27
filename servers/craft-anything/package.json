@@ -1,0 +1,33 @@
+{
+  "name": "@artcraft-mcp/craft-anything",
+  "version": "1.0.0",
+  "mcpName": "io.github.artcraft-mcp/artcraft-craft-anything",
+  "description": "Craft Anything as MCP tools: general-purpose art. Requires the Craft Anything app and its CLI.",
+  "bin": {
+    "artcraft-craft-anything": "bin/artcraft-craft-anything.js"
+  },
+  "files": [
+    "bin/",
+    "README.md"
+  ],
+  "os": [
+    "darwin"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "modelcontextprotocol",
+    "artcraft",
+    "craft-anything",
+    "craft"
+  ],
+  "homepage": "https://craft.wiki/apps/craft-anything/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/artcraft-mcp/artcraft-mcp.git",
+    "directory": "servers/craft-anything"
+  },
+  "license": "MIT"
+}

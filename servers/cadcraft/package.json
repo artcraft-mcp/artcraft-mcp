@@ -1,0 +1,33 @@
+{
+  "name": "@artcraft-mcp/cadcraft",
+  "version": "1.0.0",
+  "mcpName": "io.github.artcraft-mcp/artcraft-cadcraft",
+  "description": "CADCraft as MCP tools: CAD drawings. Requires the CADCraft app and its CLI.",
+  "bin": {
+    "artcraft-cadcraft": "bin/artcraft-cadcraft.js"
+  },
+  "files": [
+    "bin/",
+    "README.md"
+  ],
+  "os": [
+    "darwin"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "modelcontextprotocol",
+    "artcraft",
+    "cadcraft",
+    "craft"
+  ],
+  "homepage": "https://craft.wiki/apps/cadcraft/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/artcraft-mcp/artcraft-mcp.git",
+    "directory": "servers/cadcraft"
+  },
+  "license": "MIT"
+}

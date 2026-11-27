@@ -1,0 +1,27 @@
+{
+  "namespace": "io.github.artcraft-mcp",
+  "npmScope": "artcraft-mcp",
+  "repo": "https://github.com/artcraft-mcp/artcraft-mcp",
+  "icon": "https://raw.githubusercontent.com/artcraft-mcp/artcraft-mcp/main/assets/artcraft.svg",
+  "version": "1.0.0",
+  "apps": [
+    { "app": "anicraft",       "title": "AniCraft",         "domain": "keyframe animation" },
+    { "app": "cadcraft",       "title": "CADCraft",         "domain": "CAD drawings" },
+    { "app": "craft-anything", "title": "Craft Anything",   "domain": "general-purpose art" },
+    { "app": "deckcraft",      "title": "DeckCraft",        "domain": "slide decks" },
+    { "app": "designcraft",    "title": "DesignCraft",      "domain": "layout and design" },
+    { "app": "effectcraft",    "title": "EffectCraft",      "domain": "visual effects" },
+    { "app": "figcraft",       "title": "FigCraft",         "domain": "Figma-style design" },
+    { "app": "filmcraft",      "title": "FilmCraft",        "domain": "video editing" },
+    { "app": "gridcraft",      "title": "GridCraft",        "domain": "spreadsheets" },
+    { "app": "lightcraft",     "title": "LightCraft",       "domain": "photo libraries" },
+    { "app": "materialcraft",  "title": "MaterialCraft",    "domain": "PBR materials" },
+    { "app": "pdfcraft",       "title": "PdfCraft",         "domain": "PDF documents" },
+    { "app": "photocraft",     "title": "PhotoCraft",       "domain": "photo editing" },
+    { "app": "solidcraft",     "title": "SolidCraft",       "domain": "3D solids" },
+    { "app": "soundcraft",     "title": "SoundCraft",       "domain": "audio" },
+    { "app": "texturecraft",   "title": "TextureCraft",     "domain": "textures" },
+    { "app": "vectorcraft",    "title": "VectorCraft",      "domain": "vector graphics" },
+    { "app": "wordcraft",      "title": "WordCraft",        "domain": "documents" }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "@artcraft-mcp/photocraft",
+  "version": "1.0.0",
+  "mcpName": "io.github.artcraft-mcp/artcraft-photocraft",
+  "description": "PhotoCraft as MCP tools: photo editing. Requires the PhotoCraft app and its CLI.",
+  "bin": {
+    "artcraft-photocraft": "bin/artcraft-photocraft.js"
+  },
+  "files": [
+    "bin/",
+    "README.md"
+  ],
+  "os": [
+    "darwin"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "modelcontextprotocol",
+    "artcraft",
+    "photocraft",
+    "craft"
+  ],
+  "homepage": "https://craft.wiki/apps/photocraft/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/artcraft-mcp/artcraft-mcp.git",
+    "directory": "servers/photocraft"
+  },
+  "license": "MIT"
+}

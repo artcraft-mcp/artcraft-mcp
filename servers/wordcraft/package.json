@@ -1,0 +1,33 @@
+{
+  "name": "@artcraft-mcp/wordcraft",
+  "version": "1.0.0",
+  "mcpName": "io.github.artcraft-mcp/artcraft-wordcraft",
+  "description": "WordCraft as MCP tools: documents. Requires the WordCraft app and its CLI.",
+  "bin": {
+    "artcraft-wordcraft": "bin/artcraft-wordcraft.js"
+  },
+  "files": [
+    "bin/",
+    "README.md"
+  ],
+  "os": [
+    "darwin"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "modelcontextprotocol",
+    "artcraft",
+    "wordcraft",
+    "craft"
+  ],
+  "homepage": "https://craft.wiki/apps/wordcraft/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/artcraft-mcp/artcraft-mcp.git",
+    "directory": "servers/wordcraft"
+  },
+  "license": "MIT"
+}

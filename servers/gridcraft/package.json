@@ -1,0 +1,33 @@
+{
+  "name": "@artcraft-mcp/gridcraft",
+  "version": "1.0.0",
+  "mcpName": "io.github.artcraft-mcp/artcraft-gridcraft",
+  "description": "GridCraft as MCP tools: spreadsheets. Requires the GridCraft app and its CLI.",
+  "bin": {
+    "artcraft-gridcraft": "bin/artcraft-gridcraft.js"
+  },
+  "files": [
+    "bin/",
+    "README.md"
+  ],
+  "os": [
+    "darwin"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "modelcontextprotocol",
+    "artcraft",
+    "gridcraft",
+    "craft"
+  ],
+  "homepage": "https://craft.wiki/apps/gridcraft/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/artcraft-mcp/artcraft-mcp.git",
+    "directory": "servers/gridcraft"
+  },
+  "license": "MIT"
+}

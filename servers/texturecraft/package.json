@@ -1,0 +1,33 @@
+{
+  "name": "@artcraft-mcp/texturecraft",
+  "version": "1.0.0",
+  "mcpName": "io.github.artcraft-mcp/artcraft-texturecraft",
+  "description": "TextureCraft as MCP tools: textures. Requires the TextureCraft app and its CLI.",
+  "bin": {
+    "artcraft-texturecraft": "bin/artcraft-texturecraft.js"
+  },
+  "files": [
+    "bin/",
+    "README.md"
+  ],
+  "os": [
+    "darwin"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "modelcontextprotocol",
+    "artcraft",
+    "texturecraft",
+    "craft"
+  ],
+  "homepage": "https://craft.wiki/apps/texturecraft/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/artcraft-mcp/artcraft-mcp.git",
+    "directory": "servers/texturecraft"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "artcraft-mcp",
+  "private": true,
+  "description": "MCP servers for the Craft suite of creative apps.",
+  "homepage": "https://github.com/artcraft/artcraft-mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/artcraft/artcraft-mcp.git"
+  },
+  "license": "MIT",
+  "workspaces": [
+    "servers/*"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "generate": "node scripts/generate.mjs",
+    "validate": "node scripts/validate.mjs",
+    "publish:npm": "npm publish --workspaces --access public",
+    "publish:registry": "node scripts/publish-registry.mjs"
+  }
+}

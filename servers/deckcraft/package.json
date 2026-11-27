@@ -1,0 +1,33 @@
+{
+  "name": "@artcraft-mcp/deckcraft",
+  "version": "1.0.0",
+  "mcpName": "io.github.artcraft-mcp/artcraft-deckcraft",
+  "description": "DeckCraft as MCP tools: slide decks. Requires the DeckCraft app and its CLI.",
+  "bin": {
+    "artcraft-deckcraft": "bin/artcraft-deckcraft.js"
+  },
+  "files": [
+    "bin/",
+    "README.md"
+  ],
+  "os": [
+    "darwin"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "modelcontextprotocol",
+    "artcraft",
+    "deckcraft",
+    "craft"
+  ],
+  "homepage": "https://craft.wiki/apps/deckcraft/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/artcraft-mcp/artcraft-mcp.git",
+    "directory": "servers/deckcraft"
+  },
+  "license": "MIT"
+}

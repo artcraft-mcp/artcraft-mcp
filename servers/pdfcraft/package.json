@@ -1,0 +1,33 @@
+{
+  "name": "@artcraft-mcp/pdfcraft",
+  "version": "1.0.0",
+  "mcpName": "io.github.artcraft-mcp/artcraft-pdfcraft",
+  "description": "PdfCraft as MCP tools: PDF documents. Requires the PdfCraft app and its CLI.",
+  "bin": {
+    "artcraft-pdfcraft": "bin/artcraft-pdfcraft.js"
+  },
+  "files": [
+    "bin/",
+    "README.md"
+  ],
+  "os": [
+    "darwin"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "modelcontextprotocol",
+    "artcraft",
+    "pdfcraft",
+    "craft"
+  ],
+  "homepage": "https://craft.wiki/apps/pdfcraft/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/artcraft-mcp/artcraft-mcp.git",
+    "directory": "servers/pdfcraft"
+  },
+  "license": "MIT"
+}

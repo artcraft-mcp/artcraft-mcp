@@ -1,0 +1,33 @@
+{
+  "name": "@artcraft-mcp/anicraft",
+  "version": "1.0.0",
+  "mcpName": "io.github.artcraft-mcp/artcraft-anicraft",
+  "description": "AniCraft as MCP tools: keyframe animation. Requires the AniCraft app and its CLI.",
+  "bin": {
+    "artcraft-anicraft": "bin/artcraft-anicraft.js"
+  },
+  "files": [
+    "bin/",
+    "README.md"
+  ],
+  "os": [
+    "darwin"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "modelcontextprotocol",
+    "artcraft",
+    "anicraft",
+    "craft"
+  ],
+  "homepage": "https://craft.wiki/apps/anicraft/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/artcraft-mcp/artcraft-mcp.git",
+    "directory": "servers/anicraft"
+  },
+  "license": "MIT"
+}

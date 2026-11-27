@@ -1,0 +1,37 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.artcraft-mcp/artcraft-deckcraft",
+  "title": "ArtCraft · DeckCraft",
+  "description": "DeckCraft as MCP tools: slide decks. Requires the DeckCraft app and its CLI.",
+  "version": "1.0.0",
+  "websiteUrl": "https://craft.wiki/apps/deckcraft/",
+  "repository": {
+    "url": "https://github.com/artcraft-mcp/artcraft-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/artcraft-mcp/artcraft-mcp/main/assets/artcraft.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@artcraft-mcp/deckcraft",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp"
+        }
+      ]
+    }
+  ]
+}

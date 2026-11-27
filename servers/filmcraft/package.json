@@ -1,0 +1,33 @@
+{
+  "name": "@artcraft-mcp/filmcraft",
+  "version": "1.0.0",
+  "mcpName": "io.github.artcraft-mcp/artcraft-filmcraft",
+  "description": "FilmCraft as MCP tools: video editing. Requires the FilmCraft app and its CLI.",
+  "bin": {
+    "artcraft-filmcraft": "bin/artcraft-filmcraft.js"
+  },
+  "files": [
+    "bin/",
+    "README.md"
+  ],
+  "os": [
+    "darwin"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "modelcontextprotocol",
+    "artcraft",
+    "filmcraft",
+    "craft"
+  ],
+  "homepage": "https://craft.wiki/apps/filmcraft/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/artcraft-mcp/artcraft-mcp.git",
+    "directory": "servers/filmcraft"
+  },
+  "license": "MIT"
+}

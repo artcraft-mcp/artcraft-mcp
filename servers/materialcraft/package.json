@@ -1,0 +1,33 @@
+{
+  "name": "@artcraft-mcp/materialcraft",
+  "version": "1.0.0",
+  "mcpName": "io.github.artcraft-mcp/artcraft-materialcraft",
+  "description": "MaterialCraft as MCP tools: PBR materials. Requires the MaterialCraft app and its CLI.",
+  "bin": {
+    "artcraft-materialcraft": "bin/artcraft-materialcraft.js"
+  },
+  "files": [
+    "bin/",
+    "README.md"
+  ],
+  "os": [
+    "darwin"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "modelcontextprotocol",
+    "artcraft",
+    "materialcraft",
+    "craft"
+  ],
+  "homepage": "https://craft.wiki/apps/materialcraft/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/artcraft-mcp/artcraft-mcp.git",
+    "directory": "servers/materialcraft"
+  },
+  "license": "MIT"
+}

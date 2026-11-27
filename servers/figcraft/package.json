@@ -1,0 +1,33 @@
+{
+  "name": "@artcraft-mcp/figcraft",
+  "version": "1.0.0",
+  "mcpName": "io.github.artcraft-mcp/artcraft-figcraft",
+  "description": "FigCraft as MCP tools: Figma-style design. Requires the FigCraft app and its CLI.",
+  "bin": {
+    "artcraft-figcraft": "bin/artcraft-figcraft.js"
+  },
+  "files": [
+    "bin/",
+    "README.md"
+  ],
+  "os": [
+    "darwin"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "modelcontextprotocol",
+    "artcraft",
+    "figcraft",
+    "craft"
+  ],
+  "homepage": "https://craft.wiki/apps/figcraft/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/artcraft-mcp/artcraft-mcp.git",
+    "directory": "servers/figcraft"
+  },
+  "license": "MIT"
+}

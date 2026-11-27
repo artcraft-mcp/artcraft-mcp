@@ -1,0 +1,33 @@
+{
+  "name": "@artcraft-mcp/vectorcraft",
+  "version": "1.0.0",
+  "mcpName": "io.github.artcraft-mcp/artcraft-vectorcraft",
+  "description": "VectorCraft as MCP tools: vector graphics. Requires the VectorCraft app and its CLI.",
+  "bin": {
+    "artcraft-vectorcraft": "bin/artcraft-vectorcraft.js"
+  },
+  "files": [
+    "bin/",
+    "README.md"
+  ],
+  "os": [
+    "darwin"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "modelcontextprotocol",
+    "artcraft",
+    "vectorcraft",
+    "craft"
+  ],
+  "homepage": "https://craft.wiki/apps/vectorcraft/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/artcraft-mcp/artcraft-mcp.git",
+    "directory": "servers/vectorcraft"
+  },
+  "license": "MIT"
+}

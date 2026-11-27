@@ -1,0 +1,33 @@
+{
+  "name": "@artcraft-mcp/lightcraft",
+  "version": "1.0.0",
+  "mcpName": "io.github.artcraft-mcp/artcraft-lightcraft",
+  "description": "LightCraft as MCP tools: photo libraries. Requires the LightCraft app and its CLI.",
+  "bin": {
+    "artcraft-lightcraft": "bin/artcraft-lightcraft.js"
+  },
+  "files": [
+    "bin/",
+    "README.md"
+  ],
+  "os": [
+    "darwin"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "modelcontextprotocol",
+    "artcraft",
+    "lightcraft",
+    "craft"
+  ],
+  "homepage": "https://craft.wiki/apps/lightcraft/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/artcraft-mcp/artcraft-mcp.git",
+    "directory": "servers/lightcraft"
+  },
+  "license": "MIT"
+}

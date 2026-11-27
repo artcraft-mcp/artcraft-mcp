@@ -1,0 +1,33 @@
+{
+  "name": "@artcraft-mcp/effectcraft",
+  "version": "1.0.0",
+  "mcpName": "io.github.artcraft-mcp/artcraft-effectcraft",
+  "description": "EffectCraft as MCP tools: visual effects. Requires the EffectCraft app and its CLI.",
+  "bin": {
+    "artcraft-effectcraft": "bin/artcraft-effectcraft.js"
+  },
+  "files": [
+    "bin/",
+    "README.md"
+  ],
+  "os": [
+    "darwin"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "modelcontextprotocol",
+    "artcraft",
+    "effectcraft",
+    "craft"
+  ],
+  "homepage": "https://craft.wiki/apps/effectcraft/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/artcraft-mcp/artcraft-mcp.git",
+    "directory": "servers/effectcraft"
+  },
+  "license": "MIT"
+}
