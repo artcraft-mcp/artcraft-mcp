@@ -1,0 +1,34 @@
+name: Publish to the MCP Registry
+
+# Publishing under io.github.artcraft-mcp needs proof that the caller can read the
+# organisation role. GitHub Actions OIDC provides that without a personal token.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install mcp-publisher
+        run: |
+          curl -fsSL https://github.com/modelcontextprotocol/registry/releases/latest/download/mcp-publisher_linux_amd64.tar.gz \
+            | tar -xz mcp-publisher
+          sudo install -m 0755 mcp-publisher /usr/local/bin/mcp-publisher
+
+      - name: Authenticate with the registry
+        run: mcp-publisher login github-oidc
+
+      - name: Publish every server
+        run: |
+          set -euo pipefail
+          for dir in servers/*/; do
+            echo "::group::$dir"
+            (cd "$dir" && mcp-publisher publish)
+            echo "::endgroup::"
+          done

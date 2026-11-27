@@ -105,6 +105,10 @@ node scripts/publish-registry.mjs --dry-run
 node scripts/publish-registry.mjs
 ```
 
+The registry step can also run in CI: **Actions → Publish to the MCP Registry → Run
+workflow**. It authenticates with GitHub OIDC, which is the only way `mcp-publisher`
+proves an organisation role without a personal access token.
+
 Verify:
 
 ```sh
